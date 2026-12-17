@@ -1,0 +1,74 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #17211c;
+}
+
+body {
+  width: 320px;
+  margin: 0;
+  padding: 14px;
+  background: #f7faf8;
+}
+
+h1 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.meta,
+.prompt,
+.status {
+  margin: 8px 0 0;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.meta {
+  color: #4d6156;
+}
+
+.prompt {
+  padding: 8px;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid #d7e4dc;
+  word-break: break-all;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+button {
+  flex: 1;
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 10px;
+  background: #1f8a4c;
+  color: #fff;
+  font: 600 13px/1.2 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+button.secondary {
+  background: #e7eee9;
+  color: #173024;
+}
+
+.status {
+  min-height: 1.4em;
+  color: #173024;
+}
+
+.status.error {
+  color: #8d2b2b;
+}

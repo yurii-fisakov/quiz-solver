@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Quiz Helper",
+  "version": "0.1.0",
+  "description": "Sends the current page to a local Cursor CLI agent and marks quiz answers.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["http://127.0.0.1:17321/*"],
+  "action": {
+    "default_title": "Quiz Helper",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
